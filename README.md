@@ -1,57 +1,47 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shirleylim-ai/shirleylim-ai/main/banner.svg" alt="Shirley Lim: founder of Avernixx and AI engineer, Singapore" width="100%" />
+<img src="https://raw.githubusercontent.com/shirleylim-ai/shirleylim-ai/main/banner.svg" alt="Shirley Lim, Founder and CEO of Avernixx" width="100%" />
 
-### I build custom AI automation and agentic systems that are governed and legally compliant.
+### Founder & CEO of [Avernixx](https://www.avernixx.com). I build AI agents that do real work, with guardrails from day one.
 
-[![Avernixx](https://img.shields.io/badge/Founder-Avernixx-2a78d6?logo=github&logoColor=white)](https://github.com/avernixx-ai)
-[![Website](https://img.shields.io/badge/Website-avernixx.com-0d2b3e?logo=googlechrome&logoColor=white)](https://www.avernixx.com)
-[![Email](https://img.shields.io/badge/Email-shirley__lim%40avernixx.com-1b7f8c?logo=gmail&logoColor=white)](mailto:shirley_lim@avernixx.com?subject=Project%20enquiry%20from%20GitHub)
-![Location](https://img.shields.io/badge/Based%20in-Singapore-1baf7a)
+[![Avernixx](https://img.shields.io/badge/Founder%20%26%20CEO-Avernixx-2a78d6)](https://www.avernixx.com)
+[![Email](https://img.shields.io/badge/Email-shirley__lim%40avernixx.com-1b7f8c?logo=gmail&logoColor=white)](mailto:shirley_lim@avernixx.com?subject=Hello%20from%20GitHub)
+![Location](https://img.shields.io/badge/HQ-Singapore-1baf7a)
 
 </div>
 
 ---
 
-## About me
+## The mission
 
-- 🏢 Founder of [**Avernixx**](https://github.com/avernixx-ai), a Singapore company that builds governed AI for business.
-- 🛠️ **I build, not just advise.** From AI agents to data pipelines, I take ideas all the way to working software.
-- 🛡️ Human oversight, clear limits and privacy by design, with Singapore's PDPA in mind.
-- 🤝 Open to project enquiries, collaborations and fractional AI leadership for small and mid-sized teams.
+Most businesses don't need another AI demo. They need AI that answers the customer at 2am, follows up the lead nobody chased and clears the back-office queue, without putting their data or reputation at risk.
 
-## Featured work
+That's what we're building at **Avernixx**: AI agents for small and mid-sized businesses, shipped with governance built in rather than bolted on.
 
-### [Expenses Tracker AI](https://github.com/shirleylim-ai/Expenses-Tracker-AI) · [live demo](https://shirleylim-ai.github.io/Expenses-Tracker-AI/)
+## What I'm building
 
-A private expense tracker: snap a receipt and the form fills itself in, then get a month-end forecast and spot unusual charges. It works with **no sign-up and no cloud AI**: everything runs in your browser.
+- 🤖 **AI agents that work 24/7.** Sales, customer support and back-office agents that plug into the tools a team already uses.
+- 🛡️ **Governance as a feature.** Human oversight, audit trails, kill switches and privacy by design, built for Singapore's PDPA and global AI rules.
+- 🧩 **Product, not projects.** Repeatable AI products that a business can switch on, measure and trust.
 
-- **Receipt scanning, auto-categorising and insights** that run on your own device
-- **Export** to CSV, JSON or PDF, plus read-only share links with QR codes
-- **Quality you can check:** strict TypeScript, 91 automated tests, CI on every change, and an honest list of limits in the README
+## How I operate
 
-<sub>A demonstration with made-up sample data. Client work is private.</sub>
+- **Founder who ships.** I write the code: agents, full-stack apps, data pipelines.
+- **Speed with a seatbelt.** Move fast, test everything, never cut corners on data.
+- **Honest by default.** No hype and no made-up numbers. If it isn't live, I say so.
 
-## Tools I use
+## Building with
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?logo=supabase&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## Let's talk
+## Let's build
 
-Got a project or an idea? Tell me what slows your team down.
+Operators, founders and teams who want AI that actually ships: I'd love to hear what's slowing you down.
 
 🌐 [avernixx.com](https://www.avernixx.com)  
-✉️ [shirley_lim@avernixx.com](mailto:shirley_lim@avernixx.com?subject=Project%20enquiry%20from%20GitHub)
-
-<div align="center">
-
-<sub>If my open-source work helps you, a ⭐ on the repo means a lot.</sub>
-
-</div>
+✉️ [shirley_lim@avernixx.com](mailto:shirley_lim@avernixx.com?subject=Hello%20from%20GitHub)
