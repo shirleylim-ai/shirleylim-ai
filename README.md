@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/shirleylim-ai/shirleylim-ai/main/banner.svg" alt="Shirley Lim, Founder and CEO of Avernixx" width="100%" />
 
-### Founder & CEO of [Avernixx](https://www.avernixx.com). I build AI agents that do real work, with guardrails from day one.
+### Founder & CEO of [Avernixx](https://www.avernixx.com). I build governed agentic AI that delivers outcomes, not demos.
 
 [![Avernixx](https://img.shields.io/badge/Founder%20%26%20CEO-Avernixx-2a78d6)](https://www.avernixx.com)
 [![Email](https://img.shields.io/badge/Email-shirley__lim%40avernixx.com-1b7f8c?logo=gmail&logoColor=white)](mailto:shirley_lim@avernixx.com?subject=Hello%20from%20GitHub)
@@ -14,15 +14,15 @@
 
 ## The mission
 
-Most businesses don't need another AI demo. They need AI that answers the customer at 2am, follows up the lead nobody chased and clears the back-office queue, without putting their data or reputation at risk.
+Most companies don't need another chatbot. They need AI that runs real business processes, delivers results they can measure, and stands up to a regulator, a board and a security review.
 
-That's what we're building at **Avernixx**: AI agents for small and mid-sized businesses, shipped with governance built in rather than bolted on.
+That's what we're building at **Avernixx**: enterprise-grade agentic AI with governance built in rather than bolted on.
 
 ## What I'm building
 
-- 🤖 **AI agents that work 24/7.** Sales, customer support and back-office agents that plug into the tools a team already uses.
-- 🛡️ **Governance as a feature.** Human oversight, audit trails, kill switches and privacy by design, built for Singapore's PDPA and global AI rules.
-- 🧩 **Product, not projects.** Repeatable AI products that a business can switch on, measure and trust.
+- 🛡️ **GaaS: Governance-as-a-Service.** Governance, security and containment for companies running AI: policies, human oversight, audit trails, kill switches and risk controls, mapped to Singapore's PDPA, the EU AI Act, ISO/IEC 42001 and the NIST AI RMF.
+- 🎯 **Outcome-as-a-Service.** We don't sell software seats or hours. We run agentic systems that own a business process end to end, and we're measured on the outcome it delivers.
+- 🧠 **Bespoke AI solutions.** Custom agentic systems, data pipelines and AI products designed around a company's own data, workflows and risk profile.
 
 ## How I operate
 
@@ -41,7 +41,7 @@ That's what we're building at **Avernixx**: AI agents for small and mid-sized bu
 
 ## Let's build
 
-Operators, founders and teams who want AI that actually ships: I'd love to hear what's slowing you down.
+Leaders who want AI that moves a real number, safely: let's talk about the outcome you need.
 
 🌐 [avernixx.com](https://www.avernixx.com)  
 ✉️ [shirley_lim@avernixx.com](mailto:shirley_lim@avernixx.com?subject=Hello%20from%20GitHub)
