@@ -1,26 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Shirley Lim, Founder and CEO of Avernixx, Singapore">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Shirley Lim, Founder and CEO of Avernixx. Governance-as-a-Service, Outcome-as-a-Service and bespoke AI. Singapore.">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d2b3e"/>
-      <stop offset="1" stop-color="#1b7f8c"/>
+      <stop offset="0" stop-color="#FFF4C2"/>
+      <stop offset="0.35" stop-color="#FFD9EA"/>
+      <stop offset="0.68" stop-color="#E4D7FF"/>
+      <stop offset="1" stop-color="#CFE8FF"/>
     </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+    <clipPath id="card"><rect width="1200" height="280" rx="28"/></clipPath>
   </defs>
-  <rect width="1200" height="280" rx="16" fill="url(#bg)"/>
-  <g fill="none" stroke="#a7e3ea" stroke-opacity="0.32" stroke-width="2">
-    <circle cx="1010" cy="140" r="40"/>
-    <circle cx="1010" cy="140" r="80"/>
-    <circle cx="1010" cy="140" r="120"/>
-    <circle cx="1010" cy="140" r="160"/>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="280" fill="url(#bg)"/>
+    <g filter="url(#blur)" opacity="0.85">
+      <circle cx="120" cy="40" r="110" fill="#FFE27A"/>
+      <circle cx="560" cy="290" r="130" fill="#FFB5D3"/>
+      <circle cx="860" cy="20" r="120" fill="#C8B4FF"/>
+      <circle cx="1140" cy="230" r="140" fill="#9FD3FF"/>
+    </g>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.75">
+      <circle cx="1000" cy="140" r="58" stroke-width="2"/>
+      <circle cx="1000" cy="140" r="96" stroke-width="1.5" stroke-dasharray="4 8"/>
+      <circle cx="1000" cy="140" r="134" stroke-width="1"/>
+    </g>
+    <circle cx="1000" cy="140" r="22" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="1000" cy="140" r="10" fill="#B79CFF"/>
+    <circle cx="1096" cy="140" r="9" fill="#FF9EC7"/>
+    <circle cx="932" cy="72" r="8" fill="#FFD84D"/>
+    <circle cx="905" cy="224" r="7" fill="#6FBCFF"/>
+    <circle cx="1088" cy="56" r="5" fill="#FFFFFF"/>
+    <g fill="#FFFFFF">
+      <path d="M820 60 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4z"/>
+      <path d="M1140 92 l3 9 9 3 -9 3 -3 9 -3 -9 -9 -3 9 -3z" opacity="0.9"/>
+      <path d="M850 210 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" opacity="0.85"/>
+    </g>
   </g>
-  <g fill="#d4f3f6" fill-opacity="0.9">
-    <circle cx="1010" cy="140" r="12"/>
-    <circle cx="1090" cy="100" r="7"/>
-    <circle cx="930" cy="190" r="7"/>
-    <circle cx="1050" cy="250" r="6"/>
-  </g>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
-    <text x="64" y="130" font-size="68" font-weight="700" fill="#ffffff">Shirley Lim</text>
-    <text x="66" y="184" font-size="26" fill="#d4f3f6">Founder &amp; CEO, Avernixx</text>
-    <text x="66" y="228" font-size="18" fill="#a7e3ea">Governed agentic AI. Outcomes, not demos. Singapore.</text>
+  <g font-family="'Segoe UI', -apple-system, system-ui, Helvetica, Arial, sans-serif">
+    <text x="64" y="112" font-size="60" font-weight="800" fill="#2A1F4E" letter-spacing="-1">Shirley Lim</text>
+    <text x="66" y="154" font-size="25" font-weight="600" fill="#5B3FA8">Founder &amp; CEO, Avernixx  ·  Singapore</text>
+    <g font-size="16" font-weight="700" fill="#2A1F4E">
+      <rect x="64" y="186" width="244" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#FFC7DE" stroke-width="1.5"/>
+      <text x="186" y="211" text-anchor="middle">🛡️ Governance-as-a-Service</text>
+      <rect x="322" y="186" width="222" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#D3C2FF" stroke-width="1.5"/>
+      <text x="433" y="211" text-anchor="middle">🎯 Outcome-as-a-Service</text>
+      <rect x="558" y="186" width="150" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.72" stroke="#A9D8FF" stroke-width="1.5"/>
+      <text x="633" y="211" text-anchor="middle">🧠 Bespoke AI</text>
+    </g>
   </g>
 </svg>
