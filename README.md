@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/shirleylim-ai/shirleylim-ai/17ce593e20d16ea843228d75ad643011cc8ae57f/banner.svg" alt="Shirley Lim, Founder and CEO of Avernixx" width="100%" />
+<img src="https://raw.githubusercontent.com/shirleylim-ai/shirleylim-ai/44f2d79ef11eba7e1d091c892d0b55706d9f65bf/banner.svg" alt="Shirley Lim, Founder and CEO of Avernixx" width="100%" />
 
 ### Founder & CEO of [Avernixx](https://www.avernixx.com). I build governed agentic AI that delivers outcomes, not demos.
 
