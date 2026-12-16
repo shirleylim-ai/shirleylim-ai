@@ -14,15 +14,16 @@
 
 ## The mission
 
-Most companies don't need another chatbot. They need AI that runs real business processes, delivers results they can measure, and stands up to a regulator, a board and a security review.
+AI should do real work for a business: answer every customer, follow up every lead, clear the back-office queue, and still stand up to a regulator, a board and a security review.
 
-That's what we're building at **Avernixx**: enterprise-grade agentic AI with governance built in rather than bolted on.
+That's what we're building at **Avernixx**: AI agents and chatbots that deliver measurable results, with governance built in rather than bolted on.
 
 ## What I'm building
 
-- 🛡️ **GaaS: Governance-as-a-Service.** Governance, security and containment for companies running AI: policies, human oversight, audit trails, kill switches and risk controls, mapped to Singapore's PDPA, the EU AI Act, ISO/IEC 42001 and the NIST AI RMF.
+- 🤖 **Agent-as-a-Service (AaaS).** Ready-to-run AI agents and chatbots, hosted and managed by us: sales and customer service across WhatsApp, web chat and social, plus back-office agents. Clients get a digital workforce, not another tool to manage.
 - 🎯 **Outcome-as-a-Service.** We don't sell software seats or hours. We run agentic systems that own a business process end to end, and we're measured on the outcome it delivers.
 - 🧠 **Bespoke AI solutions.** Custom agentic systems, data pipelines and AI products designed around a company's own data, workflows and risk profile.
+- 🛡️ **Governance in every build.** Human oversight, audit trails, kill switches and risk controls, mapped to Singapore's PDPA, the EU AI Act, ISO/IEC 42001 and the NIST AI RMF.
 
 ## How I operate
 
